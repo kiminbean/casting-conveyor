@@ -1,0 +1,14 @@
+vision_inspector:
+  ros__parameters:
+    camera:
+      device_id: 0               # USB 카메라 (0) 또는 PiCamera2 경로
+      use_picamera2: false        # true → picamera2 라이브러리 사용
+      width: 640
+      height: 480
+      fps: 30
+
+    inspection:
+      model_path: ""              # ML 모델 경로 (빈 값이면 규칙 기반 검사)
+      confidence_threshold: 0.85  # 판정 신뢰도 임계값
+      save_images: true           # 검사 이미지 저장
+      save_path: "/home/pi/inspection_images"

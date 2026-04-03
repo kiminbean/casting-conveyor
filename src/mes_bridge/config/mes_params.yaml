@@ -1,0 +1,5 @@
+mes_bridge:
+  ros__parameters:
+    mes:
+      api_base_url: "http://192.168.0.10:8000"   # MES FastAPI 서버
+      report_interval_sec: 5                       # 상태 보고 주기

@@ -1,0 +1,20 @@
+# ROS2 빌드 산출물
+build/
+install/
+log/
+
+# ESP32 PlatformIO 빌드
+esp32/.pio/
+esp32/.vscode/
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.eggs/
+
+# 검사 이미지
+inspection_images/
+
+# OS
+.DS_Store

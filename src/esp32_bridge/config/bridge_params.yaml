@@ -1,0 +1,6 @@
+esp32_bridge:
+  ros__parameters:
+    serial:
+      port: "/dev/ttyUSB0"    # ESP32 연결 포트 (RPi5에서)
+      baud_rate: 115200
+      timeout_sec: 1.0
